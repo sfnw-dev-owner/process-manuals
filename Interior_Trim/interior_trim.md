@@ -36,7 +36,7 @@
 
 ## Preparation
 
-- Install foam backer rod in the spaces between the front and back windows and the window framing.
+- Install foam backer rod in the spaces between the front and rear windows and the window framing.
 Use a piece of flooring or a putty knife to make insertion easier.
 - Use **TRIM** nail gun and **TRIM** nails
 - Nailing Pattern for ALL inside trim:
@@ -102,13 +102,13 @@ Use precut pieces (3-1/8" x 35") to line the sides of the window opening
 
 # Vertical Trim (2" trim boards)
 
-1. Back Wall corners
+1. Rear Wall corners
    - Use pieces of triangle trim (with the sharp point on one end) as a gauge.  Have one person hold it in place, and measure from
 the top of the baseboard to the bottom of the pointed end of the triangle trim.
    - Cut and nail a piece of trim into each corner of the rear wall.
 
 2. Side Wall Rear Corner
-   - measure from the top of the baseboards to the top of the side wall at the back corner
+   - measure from the top of the baseboards to the top of the side wall at the rear corner
    - Cut and nail. Push this trim against the rear wall trim as you are nailing, to insure a tight seam. Repeat on the other side wall.
 
 `#imgCtr("Images/rear_wall.dxf", layers:"1_Paneling,6_Wall_trim")`{=typst}
@@ -121,7 +121,7 @@ the top of the baseboard to the bottom of the pointed end of the triangle trim.
 
 4. Ceiling Seams
    - Using a precut piece of 2" trim 42" long, line up the bottom end of this trim with the vertical trim on the wall seam,
-    and line up the other end on the ceiling panel seam near the vents.  Nail this in place.
+    and center the other end on the ceiling panel seam near the roof vents.  Nail this in place.
    - Repeat on the other side of the ceiling.
 
 `#imgCtr("Images/sidewall_trim.dxf", layers:"0_Panels,2_Vertical_Trim")`{=typst}
@@ -152,21 +152,21 @@ the top of the baseboard to the bottom of the pointed end of the triangle trim.
 
 # Chair-rail trim
    - Measure up from the floor to the horizontal seam on each wall.  This should be 38½", but may vary.  Choose an average height, subtract 1",
-  measure up from the floor this amount, and mark on the wall at this dimension.  Mark 3 places on the back wall,
+  measure up from the floor this amount, and mark on the wall at this dimension.  Mark 3 places on the rear wall,
   3 places on each rear side wall section, and 2 places on each side wall front section and on the front wall under the window.
   These marks will be guides to install the chair-rail (horizontal) trim.
-   - Measure from back corner vertical trim on one side to the other back corner vertical trim.
+   - Measure from rear corner vertical trim on one side to the other rear corner vertical trim.
    - Cut a piece of 2" trim this length plus 1/16" for a snug fit.
-   - Line up back wall chair-rail trim so that its bottom edge is on the pencil marks, and nail in place
-   - Measure from the back corner trim to middle vertical trim (add 1/16" so it fits snugly), and cut 2" trim to this dimension
+   - Line up rear wall chair-rail trim so that its bottom edge is on the pencil marks, and nail in place
+   - Measure from the rear corner trim to middle vertical trim (add 1/16" so it fits snugly), and cut 2" trim to this dimension
    - Line up side wall chair-rail trim so that its bottom edge is on these marks, check that it lines up visually with the
-  corresponding trim on the back wall, and nail in place.
+  corresponding trim on the rear wall, and nail in place.
 
 Do NOT install chair-rail horizontal trim between vertical trim
 and front wall. This will be done after Front Wall trim.
 
-`#imgCtr("Images/rear_wall.dxf", iwidth:30%, layers:"1_Paneling,8_chair_rail")`{=typst}
-`#imgCtr("Images/sidewall_trim.dxf", iwidth:45%, layers:"0_Panels,4_chair_rail")`{=typst}
+`#imgCtr("Images/rear_wall.dxf", iwidth:25%, layers:"1_Paneling,8_chair_rail")`{=typst}
+`#imgCtr("Images/sidewall_trim.dxf", iwidth:50%, layers:"0_Panels,4_chair_rail")`{=typst}
 `#pagebreak()`{=typst}
 
 # Front Wall 
@@ -232,13 +232,17 @@ the top of the baseboard to the bottom of the pointed end of the triangle trim.
    - Add 1/16", and cut a piece of 2" trim to this length
    - Install this trim between the corner boards, lined up with the tops of these corner boards
 6. Install triangle trim on both sides of the front wall, pressing it up against the ceiling panels
-   - Install a pre-cut 42" length of 2" trim on each ceiling panel, pressing it up against the front-wall triangle trim to insure a tight fit
-   - Position a 12" piece of 2" trim vertically over the center seam in the front triangle and nail.
-7. Measure from the top horizontal trim on the front wall to the baseboard and cut the wide trim from step 1 to this length
+7. Install a pre-cut 42" length of 2" trim on each ceiling panel, pressing it up against the front-wall triangle trim to insure a tight fit
+8. Position a 12" piece of 2" trim vertically over the center seam in the front triangle and nail.
+
+`#pagebreak()`{=typst}
+
+9. Measure from the top horizontal trim on the front wall to the baseboard and cut the wide trim from step 1 to this length
    - Mark where a cutout must be made on this wide trim for the front shelf and support block
    - Cut out a notch for the shelf using a jigsaw. Nail in place, being sure that the edge next to the window is flush with the window liner.
 
-`#fullpage("Images/front_wall.dxf", iwidth: 75%, layers:"1_Paneling,5_trim")`{=typst}
+`#imgCtr("Images/front_wall.dxf", iwidth: 75%, layers:"1_Paneling,5_trim")`{=typst}
+`#pagebreak()`{=typst}
 
 # Final Trim
 
