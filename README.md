@@ -21,7 +21,7 @@ If you have questions about the manuals, please direct them to:
 * Ami Fischman (ami@fischman.org)
   * Technical questions related to this github repository, generating and editing manuals
 * Daphne Chong (daphne.h.chong@gmail.com)
-  * Originator of the 3d model for a Tiny Home
+  * Originator of the 3D model for a Tiny Home
 
 
 ## Setup & Installation
@@ -56,6 +56,11 @@ Generally, a bullet list is defined in markdown with a prefix of `*` `-` or `+`.
 ### Aligning images in Markdown
 
 Images that aren't geared to letter sized paper might require adjusting. These are the current settings in `post-tilt-up` and `tilt-up` manuals (where images are generated as A5 size and designed for A4 paper, which has different dimensions than Letter).
+
+There is some support for inclusion of images into the PDF documents.  render/typst-header.typ contains the functions
+
++ fullpage(path-to-image, iwidth:percentage, layers:_from_dxf)a
++ horizontal-center(path-to-image, vspace:_vertical_padding_above)
 
 #### Top of document 
 * Treat all images in the document as "figures" 
