@@ -57,10 +57,8 @@ Generally, a bullet list is defined in markdown with a prefix of `*` `-` or `+`.
 
 Images that aren't geared to letter sized paper might require adjusting. These are the current settings in `post-tilt-up` and `tilt-up` manuals (where images are generated as A5 size and designed for A4 paper, which has different dimensions than Letter).
 
-There is some support for inclusion of images into the PDF documents.  render/typst-header.typ contains the functions
-
-+ fullpage(path-to-image, iwidth:percentage, layers:_from_dxf)a
-+ horizontal-center(path-to-image, vspace:_vertical_padding_above)
+There is some support for inclusion of images into the PDF documents, and for formatting other aspects of the output in `render/typst-header.typ`.
+See `render/example*.md` for example usages, and the corresponding generated `example*.pdf` files for the outcome.
 
 #### Top of document 
 * Treat all images in the document as "figures" 
