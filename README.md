@@ -20,6 +20,8 @@ If you have questions about the manuals, please direct them to:
   * Whole-home model
 * Ami Fischman (ami@fischman.org)
   * Technical questions related to this github repository, generating and editing manuals
+* As a fallback, any questions can be sent to the Operations Manager (operations@soundfoundationsnw.org)
+
 * Daphne Chong (daphne.h.chong@gmail.com)
   * Originator of the 3D model for a Tiny Home
 
