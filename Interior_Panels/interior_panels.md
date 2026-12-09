@@ -2,7 +2,7 @@
 #title-page[
 #text(36pt, weight: "bold")[Interior Panels]
   #v(1em)
-  #text(24pt)[Jig Instructions]
+  #text(24pt)[Installation Instructions]
 ]
 ```
 
@@ -34,6 +34,8 @@ rafter back from the door. If not, mark these with felt-tip pen, using angle-iro
 - Inspect the vent blocks, to make sure that the plywood spacers are tight against the white boards at the peak of the ceiling. If light shows
 between the vent block spacers and the white board, unscrew the brown screw at that spot, use a clamp to tighten the vent block, and re-drive
 the brown screw into the vent block. 
+
+`#v(0.75in)`{=typst}
 
 ## CEILING Panels R1 & R2 (two each)
 
@@ -121,13 +123,18 @@ the brown screw into the vent block.
     - For panel D, use mark on top plate and installed screw on panel E as a guide, but mark screw positions every 8" on either side of the door frame,
       and either side of the window frame.
     - Pre-drill and screw in **SHORT** screws
-1.  Rout out the door (first), the windows, and the A/C cutout
+1. Rout out the door (first), the windows, and the A/C cutout
     - Using a spade bit, drill from outside through the paneling, near the bottom left corner of each window
     - After the back window is routed out, use the A/C cutout jig to locate the drill spot, and drill a starter hole
+1. Around front and rear windows, and around the upper part of the door, pre-drill and install short screws about every 8".
+   Some of these will already there from earlier steps. 
 1. Find and install a 4" piece of ½" plywood that goes below the remaining edge of the D panel on the narrow side next to the doorway.
-    - This piece is 38¼" long and 4" wide, and may be found in a square barrel where the trim pieces are kept.  It may alternatively labeled **E2**.
-      - Pre-drill along the long edges about 8" apart.
-      - Install, making sure that the edge next to the doorway aligns with the routed doorway above it.
+    - This piece may be on the plywood cart labeled **E2**. If not, is 38¼" long and 4" wide, and may be found in a square barrel
+      where the trim pieces are kept.
+    - Pre-drill along the long edges about 8" apart.  On the edge that will be part of the doorway, drill perpendicular to the plywood;
+      along the other long edge, which will go into the corner next to the door, slant the countersink drill as for the other panels,
+      so that driving the screws into the corner will be easier.
+    - Install, making sure that the edge next to the doorway aligns with the routed doorway above it.
 
 `#fullpage("images/wall_panels.dxf", layers:"03_Front_Panels")`{=typst}
 
